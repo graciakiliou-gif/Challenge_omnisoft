@@ -1,1 +1,2 @@
 ﻿id_offre,champ_corrige,ancienne_valeur,nouvelle_valeur,regle_appliquee,source_verification
+967,"adresse.lat_long, lat_propriete, long_propriete, lat_long, lat_long_faux",Voir audit initial,"lat=6.2221988, lon=1.1918717",Règle 1 - GPS,Nominatim (OpenStreetMap)
