@@ -1,0 +1,29 @@
+﻿id,offre.denomination,categorie_propriete.denomination,surface,cout_mensuel,cout_vente,anomalies,verification_a_effectuer,reponse_agent,statut_verification
+36,louer,Magasin,60.0,0,120000,['Loyer absent ou nul'],Montant à confirmer : possible erreur de colonne,,En attente
+41,louer,Magasin,40.0,0,70000,['Loyer absent ou nul'],Montant à confirmer : possible erreur de colonne,,En attente
+439,louer,Bureau,50.0,0,65000,['Loyer absent ou nul'],Montant à confirmer : possible erreur de colonne,,En attente
+464,louer,Bureau,25.0,0,30000,['Loyer absent ou nul'],Montant à confirmer : possible erreur de colonne,,En attente
+631,louer,Terrain,600.0,0,5500000,['Loyer absent ou nul'],Montant à confirmer : possible erreur de colonne,,En attente
+753,louer,Appartement meublé,1200.0,0,1500000,['Loyer absent ou nul'],Montant à confirmer : possible erreur de colonne,,En attente
+1064,vendre,Villa meublée,300.0,180000000,0,['Prix de vente absent ou nul'],Montant à confirmer : possible erreur de colonne,,En attente
+1071,vendre,Villa,10.0,0,0,['Prix de vente absent ou nul'],Prix de vente à confirmer auprès de l'agent,,En attente
+1148,louer,Appartement meublé,1000.0,0,1200000,['Loyer absent ou nul'],Montant à confirmer : possible erreur de colonne,,En attente
+1194,louer,Boutique,50.0,0,100000,['Loyer absent ou nul'],Montant à confirmer : possible erreur de colonne,,En attente
+1269,louer,Terrain,1200.0,0,150000000,['Loyer absent ou nul'],Montant à confirmer : possible erreur de colonne,,En attente
+1318,louer,Terrain,600.0,0,15000000,['Loyer absent ou nul'],Montant à confirmer : possible erreur de colonne,,En attente
+1352,louer,Terrain,345.0,0,37000000,['Loyer absent ou nul'],Montant à confirmer : possible erreur de colonne,,En attente
+1459,louer,Appartement meublé,100.0,0,0,['Loyer absent ou nul'],Loyer à confirmer auprès de l'agent,,En attente
+1495,louer,Chambre,10.0,0,0,['Loyer absent ou nul'],Loyer à confirmer auprès de l'agent,,En attente
+1551,vendre,Maison,10.0,0,0,['Prix de vente absent ou nul'],Prix de vente à confirmer auprès de l'agent,,En attente
+1731,louer,Appartement,0.0,70000,0,['Surface absente ou nulle'],Surface nulle : demander la surface réelle,,En attente
+1768,louer,Bureau,10.0,0,0,['Loyer absent ou nul'],Loyer à confirmer auprès de l'agent,,En attente
+1997,vendre,Terrain urbain,1800.0,0,0,['Prix de vente absent ou nul'],Prix de vente à confirmer auprès de l'agent,,En attente
+2108,louer,Appartement,0.0,250000,0,['Surface absente ou nulle'],Surface nulle : demander la surface réelle,,En attente
+2154,louer,Appartement meublé,0.0,15000,0,['Surface absente ou nulle'],Surface nulle : demander la surface réelle,,En attente
+2105,vendre,Villa,150.0,0,0,['Prix de vente absent ou nul'],Prix de vente à confirmer auprès de l'agent,,En attente
+2109,louer,Villa,0.0,1500000,0,['Surface absente ou nulle'],Surface nulle : demander la surface réelle,,En attente
+2155,louer,Villa meublée,0.0,800000,0,['Surface absente ou nulle'],Surface nulle : demander la surface réelle,,En attente
+2156,louer,Villa,0.0,1500000,0,['Surface absente ou nulle'],Surface nulle : demander la surface réelle,,En attente
+2157,louer,Villa,0.0,1500000,0,['Surface absente ou nulle'],Surface nulle : demander la surface réelle,,En attente
+2158,louer,Villa,0.0,1500000,0,['Surface absente ou nulle'],Surface nulle : demander la surface réelle,,En attente
+2161,louer,Appartement meublé,0.0,450000,0,['Surface absente ou nulle'],Surface nulle : demander la surface réelle,,En attente
